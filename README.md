@@ -1,6 +1,6 @@
 # Flacko Archive
 
-An unofficial A$AP Rocky album guide built with Expo, React Native, and React Native Web. Browse five album eras, open an album file for its tracklist and fun facts about each album
+An unofficial A$AP Rocky album guide built with Expo, React Native, and React Native Web. Browse five album eras and open an album file for its tracklist and facts.
 
 ## Run locally
 
@@ -9,15 +9,25 @@ npm install
 npm run start:phone
 ```
 
-then scan the qr code. Make sure u are logged into the same expo go account on your pc and phone
-
-## if u want to run it on the web use this command in terminal instead (easier n faster)
+Scan the QR code with Expo Go. To run the app in a browser during development:
 
 ```sh
-`npm run web`.
+npm run web
 ```
 
-The app can also run in an iOS Simulator or Android emulator with `npm run ios` and `npm run android`.
+## Build and upload the website
 
+Create a production-ready static website:
+
+```sh
+npm install
+npm run build:web
+```
+
+This creates the `dist` folder. Upload the **contents** of `dist` (including `index.html` and the `assets` folder) to your hosting provider's web root, often named `public_html`, `www`, or `htdocs`. Then open your domain in a browser. The hosting provider must serve static HTML, JavaScript, and asset files; no Node.js server is needed.
+
+Re-run `npm run build:web` and upload the new `dist` contents whenever you update the app.
+
+The app can also run in an iOS Simulator or Android emulator with `npm run ios` and `npm run android`.
 
 This is a fan-made project and is not affiliated with A$AP Rocky or his label.
